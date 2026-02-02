@@ -1,0 +1,30 @@
+[
+  {
+    "week": "week1",
+    "total": 7,
+    "active": 6,
+    "new": 7,
+    "inactive": 1
+  },
+  {
+    "week": "week2",
+    "total": "N/A",
+    "active": "N/A",
+    "new": "N/A",
+    "inactive": "N/A"
+  },
+  {
+    "week": "week3",
+    "total": "N/A",
+    "active": "N/A",
+    "new": "N/A",
+    "inactive": "N/A"
+  },
+  {
+    "week": "week4",
+    "total": "N/A",
+    "active": "N/A",
+    "new": "N/A",
+    "inactive": "N/A"
+  }
+]

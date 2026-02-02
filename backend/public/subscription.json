@@ -1,0 +1,74 @@
+[
+  {
+    "month": "January",
+    "basic": 3,
+    "standard": 2,
+    "premium": 1
+  },
+  {
+    "month": "February",
+    "basic": 4,
+    "standard": 2,
+    "premium": 1
+  },
+  {
+    "month": "March",
+    "basic": "N/A",
+    "standard": "N/A",
+    "premium": "N/A"
+  },
+  {
+    "month": "April",
+    "basic": "N/A",
+    "standard": "N/A",
+    "premium": "N/A"
+  },
+  {
+    "month": "May",
+    "basic": "N/A",
+    "standard": "N/A",
+    "premium": "N/A"
+  },
+  {
+    "month": "June",
+    "basic": "N/A",
+    "standard": "N/A",
+    "premium": "N/A"
+  },
+  {
+    "month": "July",
+    "basic": "N/A",
+    "standard": "N/A",
+    "premium": "N/A"
+  },
+  {
+    "month": "August",
+    "basic": "N/A",
+    "standard": "N/A",
+    "premium": "N/A"
+  },
+  {
+    "month": "September",
+    "basic": "N/A",
+    "standard": "N/A",
+    "premium": "N/A"
+  },
+  {
+    "month": "October",
+    "basic": "N/A",
+    "standard": "N/A",
+    "premium": "N/A"
+  },
+  {
+    "month": "November",
+    "basic": "N/A",
+    "standard": "N/A",
+    "premium": "N/A"
+  },
+  {
+    "month": "December",
+    "basic": "N/A",
+    "standard": "N/A",
+    "premium": "N/A"
+  }
+]

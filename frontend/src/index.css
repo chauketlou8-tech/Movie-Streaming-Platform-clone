@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+body {
+    overflow: hidden;
+}
+
+@layer utilities {
+    .scroll-hide::-webkit-scrollbar {
+        display: none;
+    }
+
+    .scroll-hide::-webkit-scrollbar-track {
+        display: none;
+    }
+
+    .scroll-hide::-webkit-scrollbar-thumb {
+        display: none;
+    }
+}
+
+@media (max-width: 1024px) {
+    .carousel-hidden-md {
+        display: none;
+    }
+    .large-signup-container {
+        width: 100%;
+        padding: 30px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .carousel-hidden-md {
+        display: none;
+    }
+    .large-signup-container {
+        width: 100%;
+        padding: 30px !important;
+    }
+    .text-divider {
+        width: 70px;
+        color: #00b800
+    }
+}
+
+@media (max-width: 400px) {
+    .large-signup-container {
+        width: 100%;
+        padding: 12px 30px !important;
+    }
+}
+
+@media (max-width: 330px) {
+    .large-signup-container {
+        width: 100%;
+        padding: 30px !important;
+        padding-top: 100px !important;
+    }
+}
+
+@theme{
+    --animate-slideUp: slideUp 1s ease-in-out;
+
+    @keyframes slideUp {
+        from {
+            transform: translateY(100px);
+            opacity: 0;
+        }
+        to {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+
+}

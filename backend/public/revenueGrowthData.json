@@ -1,0 +1,50 @@
+[
+  {
+    "month": "January",
+    "revenue": 794
+  },
+  {
+    "month": "February",
+    "revenue": 893
+  },
+  {
+    "month": "March",
+    "revenue": "N/A"
+  },
+  {
+    "month": "April",
+    "revenue": "N/A"
+  },
+  {
+    "month": "May",
+    "revenue": "N/A"
+  },
+  {
+    "month": "June",
+    "revenue": "N/A"
+  },
+  {
+    "month": "July",
+    "revenue": "N/A"
+  },
+  {
+    "month": "August",
+    "revenue": "N/A"
+  },
+  {
+    "month": "September",
+    "revenue": "N/A"
+  },
+  {
+    "month": "October",
+    "revenue": "N/A"
+  },
+  {
+    "month": "November",
+    "revenue": "N/A"
+  },
+  {
+    "month": "December",
+    "revenue": "N/A"
+  }
+]

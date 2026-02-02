@@ -1,0 +1,174 @@
+[
+  {
+    "title": "Crimson Protocol",
+    "type": "Movie",
+    "genre": ["Action", "Thriller", "Sci-Fi"],
+    "releaseDate": "2023-06-15",
+    "rating": { "average": 7.8, "count": 1240 },
+    "images": [
+      "https://images.unsplash.com/photo-1523961131990-5ea7c61b2107",
+      "https://images.unsplash.com/photo-1504384308090-c894fdcc538d"
+    ],
+    "details": {
+      "director": "Alex Venter",
+      "cast": ["Michael B. Jordan", "Rebecca Hall"],
+      "language": "English",
+      "ageRating": "16+",
+      "duration": 128
+    },
+    "description": "An elite operative uncovers a rogue AI weapon capable of destabilizing global security.",
+    "status": "published"
+  },
+  {
+    "title": "Iron Rift",
+    "type": "Movie",
+    "genre": ["Action", "Adventure", "Fantasy"],
+    "releaseDate": "2022-11-02",
+    "rating": { "average": 6.9, "count": 860 },
+    "images": [
+      "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+    ],
+    "details": {
+      "director": "Liam Okafor",
+      "cast": ["Chris Hemsworth", "Danai Gurira"],
+      "language": "English",
+      "ageRating": "13+",
+      "duration": 141
+    },
+    "description": "A warrior from a fractured realm must unite rival clans to stop an ancient invasion.",
+    "status": "published"
+  },
+  {
+    "title": "Velocity Run",
+    "type": "Movie",
+    "genre": ["Action", "Crime", "Drama"],
+    "releaseDate": "2024-03-08",
+    "rating": { "average": 7.2, "count": 430 },
+    "images": [
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70"
+    ],
+    "details": {
+      "director": "Nolan Price",
+      "cast": ["John David Washington", "Zendaya"],
+      "language": "English",
+      "ageRating": "16+",
+      "duration": 115
+    },
+    "description": "A getaway driver is forced into one last job that spirals into chaos.",
+    "status": "published"
+  },
+  {
+    "title": "Shadow Divide",
+    "type": "Movie",
+    "genre": ["Action", "Mystery", "Thriller"],
+    "releaseDate": "2021-09-21",
+    "rating": { "average": 7.5, "count": 990 },
+    "images": [
+      "https://images.unsplash.com/photo-1497032628192-86f99bcd76bc"
+    ],
+    "details": {
+      "director": "Sara Lindholm",
+      "cast": ["Emily Blunt", "Oscar Isaac"],
+      "language": "English",
+      "ageRating": "16+",
+      "duration": 122
+    },
+    "description": "A covert agent hunts a phantom assassin operating across borders.",
+    "status": "published"
+  },
+  {
+    "title": "Steel Horizon",
+    "type": "Movie",
+    "genre": ["Action", "Sci-Fi", "Adventure"],
+    "releaseDate": "2020-12-10",
+    "rating": { "average": 6.7, "count": 720 },
+    "images": [
+      "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa"
+    ],
+    "details": {
+      "director": "Marcus Chen",
+      "cast": ["Tom Holland", "Tessa Thompson"],
+      "language": "English",
+      "ageRating": "13+",
+      "duration": 134
+    },
+    "description": "Humanity’s last colony ship faces rebellion beyond Earth’s orbit.",
+    "status": "published"
+  },
+  {
+    "title": "Rogue Altitude",
+    "type": "Movie",
+    "genre": ["Action", "Adventure", "Thriller"],
+    "releaseDate": "2024-08-01",
+    "rating": { "average": 8.0, "count": 210 },
+    "images": [
+      "https://images.unsplash.com/photo-1508614999368-9260051292e5"
+    ],
+    "details": {
+      "director": "Helena Brooks",
+      "cast": ["Gal Gadot", "Henry Golding"],
+      "language": "English",
+      "ageRating": "13+",
+      "duration": 126
+    },
+    "description": "A hijacked hypersonic aircraft becomes the battleground for survival.",
+    "status": "scheduled"
+  },
+  {
+    "title": "Neon Ashes",
+    "type": "Movie",
+    "genre": ["Action", "Cyberpunk", "Drama"],
+    "releaseDate": "2021-02-14",
+    "rating": { "average": 7.4, "count": 680 },
+    "images": [
+      "https://images.unsplash.com/photo-1518770660439-4636190af475"
+    ],
+    "details": {
+      "director": "Kenji Mori",
+      "cast": ["Rami Malek", "Ana de Armas"],
+      "language": "English",
+      "ageRating": "16+",
+      "duration": 130
+    },
+    "description": "In a neon-lit megacity, a fixer uncovers a conspiracy tied to his past.",
+    "status": "published"
+  },
+  {
+    "title": "Last Barricade",
+    "type": "Movie",
+    "genre": ["Action", "War", "Drama"],
+    "releaseDate": "2018-10-05",
+    "rating": { "average": 6.8, "count": 390 },
+    "images": [
+      "https://images.unsplash.com/photo-1469474968028-56623f02e42e"
+    ],
+    "details": {
+      "director": "Anton Müller",
+      "cast": ["Sebastian Stan", "Florence Pugh"],
+      "language": "English",
+      "ageRating": "16+",
+      "duration": 145
+    },
+    "description": "A small unit makes a final stand behind enemy lines.",
+    "status": "published"
+  },
+  {
+    "title": "Echo Strike",
+    "type": "Movie",
+    "genre": ["Action", "Thriller", "Mystery"],
+    "releaseDate": "2025-01-12",
+    "rating": { "average": 0, "count": 0 },
+    "images": [
+      "https://images.unsplash.com/photo-1504384308090-c894fdcc538d"
+    ],
+    "details": {
+      "director": "David K. Moyo",
+      "cast": ["LaKeith Stanfield", "Jodie Turner-Smith"],
+      "language": "English",
+      "ageRating": "16+",
+      "duration": 121
+    },
+    "description": "A black-ops mission resurfaces years later with deadly consequences.",
+    "status": "draft"
+  }
+]
